@@ -1,157 +1,145 @@
+/* ============================================
+   Mundo PC — Estilos unificados (con lila)
+   ============================================ */
 
-html {
-    height: 100%;
+:root {
+  --bg-primary: #0d0f1a;
+  --bg-secondary: #161b2d;
+  --bg-card: #1e2438;
+  --border-color: #2d3a5a;
+  --accent-lila: #b39ddb;
+  --accent-lila-dark: #7e57c2;
+  --accent-blue: #4a9de0;
+  --accent-green: #00ff88;
+  --text-primary: #e8e8e8;
+  --text-secondary: #9aa3b8;
+  --font-sans: 'Segoe UI', Roboto, system-ui, sans-serif;
+  --font-mono: 'Space Mono', monospace;
 }
 
+html { height: 100%; }
 body {
-    min-height: 100vh;
-    margin: 0;
-    background-color: #1b3a6b;
-
-    display: flex;
-    flex-direction: column;
+  min-height: 100vh;
+  margin: 0;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  display: flex;
+  flex-direction: column;
 }
+
 /* HEADER */
 header {
-    background: #0f2042;
-    width: 100%;
-    border-bottom: 3px solid #4a9de0;
-    overflow: hidden;
+  background: var(--bg-secondary);
+  border-bottom: 3px solid var(--accent-lila);
+  width: 100%;
+  overflow: hidden;
 }
 
-/* LOGO */
 #logo_menu {
-    float: left;
-    width: 60px;
-    height: 60px;
-    object-fit: cover;
-    margin: 5px;
-    border-radius: 8px;
+  float: left;
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  margin: 5px;
+  border-radius: 8px;
 }
 
-/* NAV (centrado) */
 nav {
-    text-align: center;
+  text-align: center;
 }
 
-/* LISTA */
 nav ul {
-    list-style: none;
-    margin: 0;
-    padding: 0;
-    display: inline-block;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: inline-block;
 }
 
-/* ITEMS */
 nav ul li {
-    display: inline-block;
+  display: inline-block;
 }
 
 nav ul li a {
-    display: block;
-    height: 70px;              
-    line-height: 70px;         
-    padding: 0 15px;           
-    font-size: 14px;
-    color: #d0e8f8;
-    text-decoration: none;
+  display: block;
+  height: 70px;
+  line-height: 70px;
+  padding: 0 15px;
+  font-size: 14px;
+  color: var(--text-secondary);
+  text-decoration: none;
+  transition: color 0.2s ease;
 }
 
-/* HOVER */
 nav ul li a:hover {
-    color: #4a9de0;
+  color: var(--accent-lila);
 }
 
-/* CONTENIDO */
+/* MAIN */
 main {
-    padding: 20px;
-    padding: 20px;
-    flex: 1;
+  padding: 20px;
+  flex: 1;
 }
 
-/* TITULO */
 h1 {
-    color: white;
-    text-align: center;
-    background-color: #0f3d7a;
-    padding: 10px;
-    border-radius: 8px;
+  text-align: center;
+  background: var(--bg-secondary);
+  padding: 10px;
+  border-radius: 8px;
+  color: var(--accent-lila);
+  border-bottom: 2px solid var(--accent-lila);
 }
 
-/* SUBTITULOS */
-h2 {
-    color: #a8d4f5;
-    text-align: center;
+h2, h3 {
+  color: var(--accent-lila);
+  margin-left: 20px;
 }
 
-h3 {
-    color: #a8d4f5;
-    margin-left: 20px;
-}
-
-/* PARRAFOS */
 p {
-    color: white;
-    text-align: justify;
-    margin: 10px 20px;
-    line-height: 1.5;
+  color: var(--text-secondary);
+  text-align: justify;
+  margin: 10px 20px;
+  line-height: 1.6;
 }
 
-/* IMAGEN */
 img {
-    display: block;
-    width: 250px;
-    margin: 20px auto;
-    border-radius: 10px;
-    border: 2px solid #4a9de0;
+  display: block;
+  width: 250px;
+  margin: 20px auto;
+  border-radius: 10px;
+  border: 2px solid var(--accent-blue);
 }
 
-/* FOOTER */
+/* FOOTER unificado */
 #PiePa {
-    background: #0f2042;
-    color: #d0e8f8;
-    border-top: 3px solid #4a9de0;
-    padding: 10px 40px;
-
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+  background: var(--bg-secondary);
+  color: var(--text-secondary);
+  border-top: 3px solid var(--accent-lila);
+  padding: 10px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 
-/* IZQUIERDA */
-#P1 {
-    width: 30%;
-    font-size: 14px;
+#P1, #P2, #P3 {
+  font-size: 14px;
 }
 
-/* CENTRO */
-#P2 {
-    width: 40%;
-    text-align: center;
-    font-size: 14px;
-}
+#P1 { width: 30%; }
+#P2 { width: 40%; text-align: center; }
+#P3 { width: 30%; text-align: right; }
 
-/* DERECHA */
-#P3 {
-    width: 30%;
-    text-align: right;
-    font-size: 14px;
-}
-
-/* vermas*/ 
 #vermas {
-  color: black;
+  color: var(--accent-blue);
   text-decoration: none;
 }
+#vermas:hover { color: var(--accent-lila); }
 
-#vermas:hover {
-  color: red;
-}
-/*video*/
 video {
-    width: 70%;
-    max-width: 700px;
-    display: block;
-    margin: 30px auto;
-    border-radius: 10px;
+  width: 70%;
+  max-width: 700px;
+  display: block;
+  margin: 30px auto;
+  border-radius: 10px;
+  border: 2px solid var(--accent-lila);
 }
